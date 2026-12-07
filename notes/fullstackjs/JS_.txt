@@ -57,7 +57,14 @@ function random(min, max)
 	return Math.floor(r);
 }
 let rand = random(1, 50);
+
 -----
+//numero random exato (Pega exatamente o range);
+function randomNumber(min, max){
+	const r = (Math.random() * (max-min+1))+min;
+	return Math.floor(r);
+}
+----
 
 parseFloat();
 parseFloat(var2);
